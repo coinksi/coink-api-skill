@@ -1,0 +1,4 @@
+interface:
+  display_name: "CoinK API"
+  short_description: "Connect CoinK and explore market data and news"
+  default_prompt: "Use $coink-api to connect CoinK and list the tools I can use."
